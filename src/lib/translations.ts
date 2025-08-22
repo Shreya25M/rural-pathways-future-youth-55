@@ -1,0 +1,874 @@
+export const translations = {
+  en: {
+    // Login Page
+    login: {
+      title: "Welcome to RCP",
+      subtitle: "Enter your details to get started",
+      phone: "Phone",
+      email: "Email",
+      phoneNumber: "Phone Number",
+      emailAddress: "Email Address",
+      phonePlaceholder: "Enter 10-digit number",
+      emailPlaceholder: "Enter your email",
+      continueWithPhone: "Continue with Phone",
+      continueWithEmail: "Continue with Email",
+      termsText: "By continuing, you agree to our Terms & Privacy Policy"
+    },
+    // Language Selector
+    languageSelector: {
+      title: "Select Your Language",
+      subtitle: "Choose your preferred language to continue",
+      continue: "Continue"
+    },
+    // Onboarding
+    onboarding: {
+      step: "Step",
+      of: "of",
+      complete: "Complete",
+      previous: "Previous",
+      next: "Next",
+      completeSetup: "Complete Setup",
+      welcome: {
+        title: "Welcome to Rural Career Path",
+        subtitle: "Discover opportunities, build skills, and create your future in rural India",
+        features: "✨ Free skill development courses\n🎯 Personalized career guidance\n💼 Local job opportunities"
+      },
+        personal: {
+          title: "Tell us about yourself",
+          subtitle: "This helps us personalize your experience",
+          fullName: "Full Name",
+          namePlaceholder: "Enter your full name",
+          age: "Age",
+          agePlaceholder: "Enter your age",
+          ageRequirement: "You must be 18 or older to use this platform",
+          education: "Education Level",
+          educationPlaceholder: "Enter your education",
+          years: "years"
+        },
+        location: {
+          title: "Where are you from?",
+          subtitle: "We'll show you local opportunities",
+          state: "State",
+          statePlaceholder: "Enter your state",
+          district: "District",
+          districtPlaceholder: "Enter your district",
+          relocate: "I am willing to relocate for better opportunities"
+        },
+      interests: {
+        title: "What interests you?",
+        subtitle: "Select areas you want to explore"
+      }
+    },
+    // Dashboard
+    dashboard: {
+      welcome: "Welcome back",
+      subtitle: "Keep learning and growing your skills every day",
+        progress: {
+          title: "Your Progress",
+          subtitle: "Keep up the great work!",
+          overall: "Overall Completion",
+          streaks: "Streaks",
+          levelsCompleted: "Levels Completed",
+          videosWatched: "Videos Watched"
+        },
+      quickActions: {
+        title: "Quick Actions",
+        continueLearning: "Continue Learning",
+        browseJobs: "Browse Jobs"
+      },
+      tabs: {
+        home: "Home",
+        learn: "Learn",
+        jobs: "Jobs",
+        profile: "Profile",
+        resume: "Resume Builder"
+      },
+      courses: {
+        title: "My Courses",
+        browseAll: "Browse All",
+        notStarted: "Not Started",
+        inProgress: "In Progress",
+        completed: "Completed",
+        progress: "Progress",
+        modules: "modules",
+        startCourse: "Start Course",
+        continue: "Continue",
+        levels: {
+          beginner: "Beginner Level",
+          intermediate: "Intermediate Level", 
+          advanced: "Advanced Level",
+          beginnerDesc: "Basic skills and fundamentals",
+          intermediateDesc: "Advanced concepts and practical applications",
+          advancedDesc: "Expert-level knowledge and specialization"
+        },
+        backToLevels: "Back to Levels",
+        unlocked: "Unlocked",
+        locked: "Locked",
+        startLevel: "Start Level",
+        continueLevel: "Continue Level",
+        videos: "videos",
+        videoWatched: "Video Watched",
+        levelCompleted: "Level Completed!"
+      },
+      jobs: {
+        title: "Job Opportunities",
+        filter: "Filter Options",
+        packages: "Select Package",
+        basicPackage: "Basic Package",
+        premiumPackage: "Premium Package", 
+        enterprisePackage: "Enterprise Package",
+        skills: "Skills",
+        applyNow: "Apply Now",
+        frontendOpportunities: "Frontend Development Opportunities",
+        launchCareer: "Launch your career in frontend development with exciting opportunities from top companies. Our skills training program prepares you for real-world projects and modern web development challenges.",
+        remoteAvailable: "Remote and on-site opportunities available",
+        entryToSenior: "Entry-level to senior positions",
+        competitiveSalary: "Competitive salaries and growth opportunities", 
+        modernTech: "Work with modern technologies and frameworks",
+        frontendJobs: "Frontend Development Jobs",
+        lastUpdated: "Last updated:",
+        showMore: "Show More Jobs",
+        showLess: "Show Less",
+        browseMore: "Browse More Jobs",
+        location: "Location:",
+        education: "Education:",
+        experience: "Experience:",
+        requiredSkills: "Required Skills:",
+        lastDate: "Last Date:",
+        salary: "Salary:",
+        fullTime: "Full-time",
+        internship: "Internship",
+        basicDesc: "Entry-level opportunities for beginners",
+        premiumDesc: "Mid-level opportunities with better pay",
+        enterpriseDesc: "Senior roles with top companies",
+        entryLevel: "Entry-level positions",
+        basicSkills: "Basic skills required", 
+        trainingProvided: "Training provided",
+        midLevel: "Mid-level positions",
+        growthOpportunities: "Growth opportunities",
+        seniorPositions: "Senior positions",
+        highSalary: "High salary",
+        leadershipRoles: "Leadership roles",
+        selected: "Selected",
+        select: "Select",
+        clearSelection: "Clear Selection"
+      },
+      profile: {
+        title: "Profile Information",
+        myProfile: "My Profile",
+        editProfile: "Edit Profile",
+        personalInfo: "Personal Information",
+        userId: "User ID",
+        name: "Name",
+        age: "Age",
+        education: "Education",
+        location: "Location",
+        interests: "Interests",
+        willingToRelocate: "Willing to relocate",
+        yes: "Yes",
+        no: "No",
+        state: "State",
+        district: "District",
+        careerInfo: "Career Information",
+        currentRole: "Current Role",
+        desiredJob: "Desired Job",
+        skills: "Skills",
+        additionalSkills: "Additional Skills",
+        achievements: "Rewards & Achievements",
+        quickLearner: "Quick Learner",
+        quickLearnerDesc: "Completed first course",
+        consistent: "Consistent",
+        consistentDesc: "7 day streak",
+        totalPoints: "Total Points",
+        earnedBadges: "Earned Badges", 
+        available: "Available",
+        firstVideo: "First Video Watched",
+        firstVideoDesc: "Watched your first learning video",
+        courseExplorer: "Course Explorer",
+        courseExplorerDesc: "Watched videos from multiple course levels",
+        levelMaster: "Level Master", 
+        levelMasterDesc: "Completed your first course level",
+        dedicatedLearner: "Dedicated Learner",
+        dedicatedLearnerDesc: "Watched 10 or more videos",
+        years: "years"
+      }
+    },
+    // Interest categories
+    interests: {
+      technology: "Technology",
+      agriculture: "Agriculture", 
+      healthcare: "Healthcare",
+      business: "Business",
+      education: "Education",
+      handicrafts: "Handicrafts"
+    },
+    // Education levels
+    educationLevels: {
+      "10th-pass": "10th Pass",
+      "10th-fail": "10th Fail",
+      "11th-pass": "11th Pass",
+      "11th-fail": "11th Fail",
+      "12th-pass": "12th Pass",
+      "12th-fail": "12th Fail",
+      "diploma": "Diploma",
+      "other": "Other"
+    },
+    // Navigation and common UI
+    navigation: {
+      about: "About",
+      partners: "Partners",
+      backToHome: "Back to Home",
+      logout: "Log Out",
+      editProfile: "Edit Profile",
+      filter: "Filter",
+      navigation: "Navigation"
+    },
+    // OTP translations
+    otp: {
+      title: "Enter Verification Code",
+      subtitle: "We've sent a 6-digit code to",
+      enterCode: "Enter 6-digit code",
+      verifyCode: "Verify Code",
+      resendCode: "Resend Code",
+      didntReceive: "Didn't receive the code?",
+      back: "Back",
+      resendIn: "Resend in",
+      timeRemaining: "Time remaining",
+      autoFillHint: "Your browser may auto-fill the code from SMS"
+    },
+    // Onboarding step 3 - Career Information
+    career: {
+      title: "Career Information",
+      subtitle: "Tell us about your current role and career goals",
+      currentRole: "Current Role/Job",
+      currentRolePlaceholder: "e.g., Farmer, Student, Shop Assistant, etc.",
+      currentSkills: "Current Skills (Select all that apply)",
+      additionalSkills: "Additional Skills (Optional)",
+      additionalSkillsPlaceholder: "Add any other skills you have (e.g., cooking, driving, crafts, etc.)",
+      desiredJob: "Job You Want to Switch To",
+      desiredJobPlaceholder: "e.g., Digital Marketing, Computer Operator, Teaching, etc."
+    },
+    // Skills
+    skills: {
+      communication: "Communication",
+      computer: "Computer Skills", 
+      leadership: "Leadership",
+      problemSolving: "Problem Solving",
+      manualWork: "Manual Work",
+      customerService: "Customer Service",
+      teaching: "Teaching",
+      sales: "Sales"
+    }
+  },
+  hi: {
+    // Login Page
+    login: {
+      title: "RCA में आपका स्वागत है",
+      subtitle: "शुरू करने के लिए अपना विवरण दर्ज करें",
+      phone: "फोन",
+      email: "ईमेल",
+      phoneNumber: "फोन नंबर",
+      emailAddress: "ईमेल पता",
+      phonePlaceholder: "10 अंकों का नंबर दर्ज करें",
+      emailPlaceholder: "अपना ईमेल दर्ज करें",
+      continueWithPhone: "फोन से जारी रखें",
+      continueWithEmail: "ईमेल से जारी रखें", 
+      termsText: "जारी रखकर, आप हमारी शर्तों और गोपनीयता नीति से सहमत हैं"
+    },
+    // Language Selector
+    languageSelector: {
+      title: "अपनी भाषा चुनें",
+      subtitle: "जारी रखने के लिए अपनी पसंदीदा भाषा चुनें",
+      continue: "आगे बढ़ें"
+    },
+    // Onboarding
+    onboarding: {
+      step: "चरण",
+      of: "का",
+      complete: "पूर्ण",
+      previous: "पिछला",
+      next: "अगला",
+      completeSetup: "सेटअप पूरा करें",
+      welcome: {
+        title: "ग्रामीण करियर पथ में आपका स्वागत है",
+        subtitle: "अवसरों की खोज करें, कौशल निर्माण करें, और ग्रामीण भारत में अपना भविष्य बनाएं",
+        features: "✨ मुफ्त कौशल विकास पाठ्यक्रम\n🎯 व्यक्तिगत करियर मार्गदर्शन\n💼 स्थानीय नौकरी के अवसर"
+      },
+        personal: {
+          title: "अपने बारे में बताएं",
+          subtitle: "यह हमें आपके अनुभव को व्यक्तिगत बनाने में मदद करता है",
+          fullName: "पूरा नाम",
+          namePlaceholder: "अपना पूरा नाम दर्ज करें",
+          age: "उम्र", 
+          agePlaceholder: "अपनी उम्र दर्ज करें",
+          ageRequirement: "इस प्लेटफॉर्म का उपयोग करने के लिए आपकी उम्र 18 या उससे अधिक होनी चाहिए",
+          education: "शिक्षा स्तर",
+          educationPlaceholder: "अपनी शिक्षा दर्ज करें",
+          years: "साल"
+        },
+        location: {
+          title: "आप कहाँ से हैं?",
+          subtitle: "हम आपको स्थानीय अवसर दिखाएंगे",
+          state: "राज्य",
+          statePlaceholder: "अपना राज्य दर्ज करें",
+          district: "जिला",
+          districtPlaceholder: "अपना जिला दर्ज करें",
+          relocate: "मैं बेहतर अवसरों के लिए स्थानांतरित हो सकता हूं"
+        },
+      interests: {
+        title: "आपकी रुचि किसमें है?",
+        subtitle: "उन क्षेत्रों को चुनें जिन्हें आप एक्सप्लोर करना चाहते हैं"
+      }
+    },
+    // Dashboard  
+    dashboard: {
+      welcome: "वापस आपका स्वागत है",
+      subtitle: "हर दिन सीखते रहें और अपने कौशल को बढ़ाते रहें",
+        progress: {
+          title: "आपकी प्रगति",
+          subtitle: "बेहतरीन काम जारी रखें!",
+          overall: "कुल पूर्णता",
+          streaks: "स्ट्रीक्स",
+          levelsCompleted: "पूर्ण स्तर",
+          videosWatched: "देखे गए वीडियो"
+        },
+      quickActions: {
+        title: "त्वरित कार्य",
+        continueLearning: "सीखना जारी रखें",
+        browseJobs: "नौकरियां देखें"
+      },
+      tabs: {
+        home: "होम",
+        learn: "सीखें",
+        jobs: "नौकरियां",
+        profile: "प्रोफ़ाइल"
+      },
+      courses: {
+        title: "मेरे कोर्स",
+        browseAll: "सभी देखें",
+        notStarted: "शुरू नहीं किया",
+        inProgress: "प्रगति में",
+        completed: "पूर्ण",
+        progress: "प्रगति",
+        modules: "मॉड्यूल",
+        startCourse: "कोर्स शुरू करें",
+        continue: "जारी रखें",
+        levels: {
+          beginner: "शुरुआती स्तर",
+          intermediate: "मध्यम स्तर",
+          advanced: "उन्नत स्तर", 
+          beginnerDesc: "बुनियादी कौशल और मूल बातें",
+          intermediateDesc: "उन्नत अवधारणाएं और व्यावहारिक अनुप्रयोग",
+          advancedDesc: "विशेषज्ञ स्तर का ज्ञान और विशेषज्ञता"
+        },
+        backToLevels: "स्तर पर वापस जाएं",
+        unlocked: "अनलॉक",
+        locked: "लॉक",
+        startLevel: "स्तर शुरू करें",
+        continueLevel: "स्तर जारी रखें",
+        videos: "वीडियो",
+        videoWatched: "वीडियो देखा गया",
+        levelCompleted: "स्तर पूरा!"
+      },
+      jobs: {
+        title: "नौकरी के अवसर",
+        filter: "फिल्टर विकल्प",
+        skills: "कौशल",
+        applyNow: "अभी आवेदन करें",
+        frontendOpportunities: "फ्रंटएंड डेवलपमेंट के अवसर",
+        launchCareer: "शीर्ष कंपनियों के साथ रोमांचक अवसरों के साथ फ्रंटएंड डेवलपमेंट में अपना करियर शुरू करें।",
+        frontendJobs: "फ्रंटएंड डेवलपमेंट नौकरियां",
+        lastUpdated: "अंतिम बार अपडेट किया गया:",
+        browseMore: "अधिक नौकरियां देखें",
+        location: "स्थान:",
+        education: "शिक्षा:",
+        experience: "अनुभव:",
+        requiredSkills: "आवश्यक कौशल:",
+        lastDate: "अंतिम तिथि:"
+      },
+      profile: {
+        title: "प्रोफ़ाइल जानकारी",
+        myProfile: "मेरी प्रोफ़ाइल",
+        editProfile: "प्रोफ़ाइल संपादित करें",
+        personalInfo: "व्यक्तिगत जानकारी",
+        userId: "उपयोगकर्ता आईडी",
+        name: "नाम",
+        age: "उम्र",
+        education: "शिक्षा",
+        location: "स्थान",
+        interests: "रुचियां",
+        willingToRelocate: "स्थानांतरित होने को तैयार",
+        yes: "हां",
+        no: "नहीं",
+        state: "राज्य",
+        district: "जिला",
+        careerInfo: "करियर की जानकारी",
+        currentRole: "वर्तमान भूमिका",
+        desiredJob: "वांछित नौकरी",
+        skills: "कौशल",
+        additionalSkills: "अतिरिक्त कौशल",
+        achievements: "पुरस्कार और उपलब्धियां",
+        totalPoints: "कुल अंक",
+        earnedBadges: "अर्जित बैज",
+        available: "उपलब्ध",
+        years: "वर्ष"
+      }
+    },
+    // Interest categories
+    interests: {
+      technology: "तकनीक",
+      agriculture: "कृषि",
+      healthcare: "स्वास्थ्य सेवा",
+      business: "व्यापार",
+      education: "शिक्षा",
+      handicrafts: "हस्तशिल्प"
+    },
+    // Education levels
+    educationLevels: {
+      "10th-pass": "10वीं पास",
+      "10th-fail": "10वीं फेल",
+      "11th-pass": "11वीं पास",
+      "11th-fail": "11वीं फेल",
+      "12th-pass": "12वीं पास",
+      "12th-fail": "12वीं फेल",
+      "diploma": "डिप्लोमा",
+      "other": "अन्य"
+    },
+    // Navigation and common UI
+    navigation: {
+      about: "बारे में",
+      partners: "साझेदार",
+      backToHome: "होम पर वापस जाएं",
+      logout: "लॉग आउट",
+      editProfile: "प्रोफ़ाइल संपादित करें",
+      filter: "फ़िल्टर",
+      navigation: "नेवगेशन"
+    },
+    // OTP translations
+    otp: {
+      title: "सत्यापन कोड दर्ज करें",
+      subtitle: "हमने एक 6-अंकीय कोड भेजा है",
+      enterCode: "6-अंकीय कोड दर्ज करें",
+      verifyCode: "कोड सत्यापित करें",
+      resendCode: "कोड पुनः भेजें",
+      didntReceive: "कोड नहीं मिला?",
+      back: "वापस",
+      resendIn: "फिर से भेजें",
+      timeRemaining: "समय शेष",
+      autoFillHint: "आपका ब्राउज़र SMS से कोड को अपने आप भर सकता है"
+    },
+    // Onboarding step 3 - Career Information
+    career: {
+      title: "करियर की जानकारी",
+      subtitle: "अपनी वर्तमान भूमिका और करियर लक्ष्यों के बारे में बताएं",
+      currentRole: "वर्तमान भूमिका/नौकरी",
+      currentRolePlaceholder: "जैसे, किसान, छात्र, दुकान सहायक, आदि।",
+      currentSkills: "वर्तमान कौशल (लागू होने वाले सभी का चयन करें)",
+      additionalSkills: "अतिरिक्त कौशल (वैकल्पिक)",
+      additionalSkillsPlaceholder: "आपके पास कोई अन्य कौशल जोड़ें (जैसे, खाना बनाना, ड्राइविंग, शिल्प, आदि)",
+      desiredJob: "जिस नौकरी पर आप स्विच करना चाहते हैं",
+      desiredJobPlaceholder: "जैसे, डिजिटल मार्केटिंग, कंप्यूटर ऑपरेटर, शिक्षण, आदि।"
+    },
+    // Skills
+    skills: {
+      communication: "संवाद",
+      computer: "कंप्यूटर कौशल", 
+      leadership: "नेतृत्व",
+      problemSolving: "समस्या समाधान",
+      manualWork: "शारीरिक कार्य",
+      customerService: "ग्राहक सेवा",
+      teaching: "शिक्षण",
+      sales: "बिक्री"
+    }
+  },
+  kn: {
+    // Login Page
+    login: {
+      title: "RCA ಗೆ ಸ್ವಾಗತ",
+      subtitle: "ಪ್ರಾರಂಭಿಸಲು ನಿಮ್ಮ ವಿವರಗಳನ್ನು ನಮೂದಿಸಿ",
+      phone: "ಫೋನ್",
+      email: "ಇಮೇಲ್",
+      phoneNumber: "ಫೋನ್ ಸಂಖ್ಯೆ",
+      emailAddress: "ಇಮೇಲ್ ವಿಳಾಸ",
+      phonePlaceholder: "10 ಅಂಕಗಳ ಸಂಖ್ಯೆ ನಮೂದಿಸಿ",
+      emailPlaceholder: "ನಿಮ್ಮ ಇಮೇಲ್ ನಮೂದಿಸಿ",
+      continueWithPhone: "ಫೋನ್‌ನೊಂದಿಗೆ ಮುಂದುವರಿಸಿ",
+      continueWithEmail: "ಇಮೇಲ್‌ನೊಂದಿಗೆ ಮುಂದುವರಿಸಿ",
+      termsText: "ಮುಂದುವರಿಸುವ ಮೂಲಕ, ನೀವು ನಮ್ಮ ನಿಯಮಗಳು ಮತ್ತು ಗೌಪ್ಯತೆ ನೀತಿಗೆ ಸಮ್ಮತಿಸುತ್ತೀರಿ"
+    },
+    // Language Selector  
+    languageSelector: {
+      title: "ನಿಮ್ಮ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      subtitle: "ಮುಂದುವರಿಸಲು ನಿಮ್ಮ ಆದ್ಯತೆಯ ಭಾಷೆಯನ್ನು ಆಯ್ಕೆಮಾಡಿ",
+      continue: "ಮುಂದುವರಿಸಿ"
+    },
+    // Onboarding
+    onboarding: {
+      step: "ಹಂತ",
+      of: "ರ",
+      complete: "ಪೂರ್ಣ",
+      previous: "ಹಿಂದಿನ",
+      next: "ಮುಂದಿನ", 
+      completeSetup: "ಸೆಟಪ್ ಪೂರ್ಣಗೊಳಿಸಿ",
+      welcome: {
+        title: "ಗ್ರಾಮೀಣ ವೃತ್ತಿ ಮಾರ್ಗಕ್ಕೆ ಸ್ವಾಗತ",
+        subtitle: "ಅವಕಾಶಗಳನ್ನು ಅನ್ವೇಷಿಸಿ, ಕೌಶಲ್ಯಗಳನ್ನು ನಿರ್ಮಿಸಿ ಮತ್ತು ಗ್ರಾಮೀಣ ಭಾರತದಲ್ಲಿ ನಿಮ್ಮ ಭವಿಷ್ಯವನ್ನು ರಚಿಸಿ",
+        features: "✨ ಉಚಿತ ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ ಕೋರ್ಸ್‌ಗಳು\n🎯 ವೈಯಕ್ತಿಕ ವೃತ್ತಿ ಮಾರ್ಗದರ್ಶನ\n💼 ಸ್ಥಳೀಯ ಉದ್ಯೋಗ ಅವಕಾಶಗಳು"
+      },
+      personal: {
+        title: "ನಿಮ್ಮ ಬಗ್ಗೆ ಹೇಳಿ",
+        subtitle: "ಇದು ನಿಮ್ಮ ಅನುಭವವನ್ನು ವೈಯಕ್ತಿಕಗೊಳಿಸಲು ಸಹಾಯ ಮಾಡುತ್ತದೆ",
+        fullName: "ಪೂರ್ಣ ಹೆಸರು",
+        namePlaceholder: "ನಿಮ್ಮ ಪೂರ್ಣ ಹೆಸರನ್ನು ನಮೂದಿಸಿ",
+        age: "ವಯಸ್ಸು",
+        agePlaceholder: "ನಿಮ್ಮ ವಯಸ್ಸನ್ನು ನಮೂದಿಸಿ",
+        ageRequirement: "ಈ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್ ಬಳಸಲು ನಿಮ್ಮ ವಯಸ್ಸು 18 ಅಥವಾ ಹೆಚ್ಚಿರಬೇಕು",
+        education: "ಶಿಕ್ಷಣ ಮಟ್ಟ",
+        educationPlaceholder: "ನಿಮ್ಮ ಶಿಕ್ಷಣ ನಮೂದಿಸಿ",
+        years: "ವರ್ಷಗಳು"
+      },
+      location: {
+        title: "ನೀವು ಎಲ್ಲಿಂದ ಬಂದಿದ್ದೀರಿ?",
+        subtitle: "ನಾವು ನಿಮಗೆ ಸ್ಥಳೀಯ ಅವಕಾಶಗಳನ್ನು ತೋರಿಸುತ್ತೇವೆ",
+        state: "ರಾಜ್ಯ",
+        statePlaceholder: "ನಿಮ್ಮ ರಾಜ್ಯವನ್ನು ನಮೂದಿಸಿ",
+        district: "ಜಿಲ್ಲೆ",
+        districtPlaceholder: "ನಿಮ್ಮ ಜಿಲ್ಲೆಯನ್ನು ನಮೂದಿಸಿ",
+        relocate: "ಉತ್ತಮ ಅವಾಶಗಳಿಗಾಗಿ ನಾನು ಸ್ಥಳಾಂತರಿಸಲು ಸಿದ್ಧ"
+      },
+      interests: {
+        title: "ನಿಮಗೆ ಏನು ಆಸಕ್ತಿ?",
+        subtitle: "ನೀವು ಅನ್ವೇಷಿಸಲು ಬಯಸುವ ಕ್ಷೇತ್ರಗಳನ್ನು ಆಯ್ಕೆಮಾಡಿ"
+      }
+    },
+    // Dashboard
+    dashboard: {
+      welcome: "ಹಿಂತಿರುಗಿ ಸ್ವಾಗತ",
+      subtitle: "ಪ್ರತಿದಿನ ಕಲಿಯುತ್ತಲೇ ಇರಿ ಮತ್ತು ನಿಮ್ಮ ಕೌಶಲ್ಯಗಳನ್ನು ಬೆಳೆಸಿ",
+      progress: {
+        title: "ನಿಮ್ಮ ಪ್ರಗತಿ",
+        subtitle: "ಅದ್ಭುತ ಕೆಲಸವನ್ನು ಮುಂದುವರಿಸಿ!",
+        overall: "ಒಟ್ಟಾರೆ ಪೂರ್ಣಗೊಳಿಸುವಿಕೆ",
+        streaks: "ಸ್ಟ್ರೀಕ್ಸ್",
+        levelsCompleted: "ಪೂರ್ಣಗೊಂಡ ಹಂತಗಳು",
+        videosWatched: "ನೋಡಿದ ವಿಡಿಯೋಗಳು"
+      },
+      quickActions: {
+        title: "ತ್ವರಿತ ಕ್ರಿಯೆಗಳು",
+        continueLearning: "ಕಲಿಕೆಯನ್ನು ಮುಂದುವರಿಸಿ",
+        browseJobs: "ಉದ್ಯೋಗಗಳನ್ನು ಬ್ರೌಸ್ ಮಾಡಿ"
+      },
+      tabs: {
+        home: "ಮುಖ್ಯ",
+        learn: "ಕಲಿಯಿರಿ",
+        jobs: "ಉದ್ಯೋಗಗಳು",
+        profile: "ಪ್ರೊಫೈಲ್"
+      },
+      courses: {
+        title: "ನನ್ನ ಕೋರ್ಸ್‌ಗಳು",
+        browseAll: "ಎಲ್ಲವನ್ನೂ ಬ್ರೌಸ್ ಮಾಡಿ",
+        notStarted: "ಪ್ರಾರಂಭಿಸಿಲ್ಲ",
+        inProgress: "ಪ್ರಗತಿಯಲ್ಲಿದೆ",
+        completed: "ಪೂರ್ಣಗೊಂಡಿದೆ",
+        progress: "ಪ್ರಗತಿ",
+        modules: "ಮಾಡ್ಯೂಲ್‌ಗಳು",
+        startCourse: "ಕೋರ್ಸ್ ಪ್ರಾರಂಭಿಸಿ",
+        continue: "ಮುಂದುವರಿಸಿ"
+      },
+      jobs: {
+        title: "ಉದ್ಯೋಗ ಅವಕಾಶಗಳು",
+        filter: "ಫಿಲ್ಟರ್",
+        skills: "ಕೌಶಲ್ಯಗಳು",
+        applyNow: "ಈಗ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ"
+      },
+      profile: {
+        title: "ಪ್ರೊಫೈಲ್ ಮಾಹಿತಿ",
+        name: "ಹೆಸರು",
+        age: "ವಯಸ್ಸು",
+        education: "ಶಿಕ್ಷಣ",
+        location: "ಸ್ಥಳ",
+        interests: "ಆಸಕ್ತಿಗಳು",
+        willingToRelocate: "ಸ್ಥಳಾಂತರಿಸಲು ಸಿದ್ಧ",
+        yes: "ಹೌದು",
+        no: "ಇಲ್ಲ",
+        achievements: "ಸಾಧನೆಗಳು",
+        quickLearner: "ತ್ವರಿತ ಕಲಿಯುವವರು",
+        quickLearnerDesc: "ಮೊದಲ ಕೋರ್ಸ್ ಪೂರ್ಣಗೊಳಿಸಿದರು",
+        consistent: "ಸ್ಥಿರ",
+        consistentDesc: "7 ದಿನಗಳ ಸ್ಟ್ರೀಕ್"
+      }
+    },
+    // Interest categories
+    interests: {
+      technology: "ತಂತ್ರಜ್ಞಾನ",
+      agriculture: "ಕೃಷಿ",
+      healthcare: "ಆರೋಗ್ಯ ಸೇವೆ",
+      business: "ವ್ಯಾಪಾರ",
+      education: "ಶಿಕ್ಷಣ",
+      handicrafts: "ಕಸಬು"
+    },
+    // Education levels
+    educationLevels: {
+      "10th-pass": "10ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣ",
+      "10th-fail": "10ನೇ ತರಗತಿ ಅನುತ್ತೀರ್ಣ",
+      "11th-pass": "11ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣ",
+      "11th-fail": "11ನೇ ತರಗತಿ ಅನುತ್ತೀರ್ಣ",
+      "12th-pass": "12ನೇ ತರಗತಿ ಉತ್ತೀರ್ಣ",
+      "12th-fail": "12ನೇ ತರಗತಿ ಅನುತ್ತೀರ್ಣ",
+      "diploma": "ಡಿಪ್ಲೊಮಾ",
+      "other": "ಇತರೆ"
+    },
+    // Navigation and common UI
+    navigation: {
+      about: "ಬಗ್ಗೆ",
+      partners: "ಪಾಲುದಾರರು",
+      backToHome: "ಮುಖ್ಯಕ್ಕೆ ಹಿಂತಿರುಗಿ",
+      logout: "ಲಾಗ್ ಔಟ್",
+      editProfile: "ಪ್ರೊಫೈಲ್ ಸಂಪಾದಿಸಿ",
+      filter: "ಫಿಲ್ಟರ್",
+      navigation: "ನ್ಯಾವಿಗೇಶನ್"
+    },
+    // OTP translations
+    otp: {
+      title: "ಪರಿಶೀಲನಾ ಕೋಡ್ ನಮೂದಿಸಿ",
+      subtitle: "ನಾವು 6-ಅಂಕಿಯ ಕೋಡ್ ಕಳುಹಿಸಿದ್ದೇವೆ",
+      enterCode: "6-ಅಂಕಿಯ ಕೋಡ್ ನಮೂದಿಸಿ",
+      verifyCode: "ಕೋಡ್ ಪರಿಶೀಲಿಸಿ",
+      resendCode: "ಕೋಡ್ ಮರು ಕಳುಹಿಸಿ",
+      didntReceive: "ಕೋಡ್ ಸಿಗಲಿಲ್ಲವೇ?",
+      back: "ಹಿಂದೆ",
+      resendIn: "ಮರು ಕಳುಹಿಸಿ",
+      timeRemaining: "ಸಮಯ ಉಳಿದಿದೆ",
+      autoFillHint: "ನಿಮ್ಮ ಬ್ರೌಸರ್ SMS ನಿಂದ ಕೋಡ್ ಅನ್ನು ಸ್ವಯಂಚಾಲಿತವಾಗಿ ತುಂಬಬಹುದು"
+    },
+    // Onboarding step 3 - Career Information
+    career: {
+      title: "ವೃತ್ತಿ ಮಾಹಿತಿ",
+      subtitle: "ನಿಮ್ಮ ಪ್ರಸ್ತುತ ಪಾತ್ರ ಮತ್ತು ವೃತ್ತಿ ಗುರಿಗಳ ಬಗ್ಗೆ ಹೇಳಿ",
+      currentRole: "ಪ್ರಸ್ತುತ ಪಾತ್ರ/ಕೆಲಸ",
+      currentRolePlaceholder: "ಉದಾ., ರೈತ, ವಿದ್ಯಾರ್ಥಿ, ಅಂಗಡಿ ಸಹಾಯಕ, ಇತ್ಯಾದಿ.",
+      currentSkills: "ಪ್ರಸ್ತುತ ಕೌಶಲ್ಯಗಳು (ಅನ್ವಯಿಸುವ ಎಲ್ಲವನ್ನೂ ಆಯ್ಕೆಮಾಡಿ)",
+      additionalSkills: "ಹೆಚ್ಚುವರಿ ಕೌಶಲ್ಯಗಳು (ಐಚ್ಛಿಕ)",
+      additionalSkillsPlaceholder: "ನೀವು ಹೊಂದಿರುವ ಯಾವುದೇ ಇತರ ಕೌಶಲ್ಯಗಳನ್ನು ಸೇರಿಸಿ (ಉದಾ., ಅಡುಗೆ, ಚಾಲನೆ, ಕರಕುಶಲ, ಇತ್ಯಾದಿ)",
+      desiredJob: "ನೀವು ಬದಲಾಯಿಸಲು ಬಯಸುವ ಕೆಲಸ",
+      desiredJobPlaceholder: "ಉದಾ., ಡಿಜಿಟಲ್ ಮಾರ್ಕೆಟಿಂಗ್, ಕಂಪ್ಯೂಟರ್ ಆಪರೇಟರ್, ಬೋಧನೆ, ಇತ್ಯಾದಿ."
+    },
+    // Skills
+    skills: {
+      communication: "ಸಂವಹನ",
+      computer: "ಕಂಪ್ಯೂಟರ್ ಕೌಶಲ್ಯಗಳು", 
+      leadership: "ನಾಯಕತ್ವ",
+      problemSolving: "ಸಮಸ್ಯೆ ಪರಿಹಾರ",
+      manualWork: "ಕೈಯಿಂದ ಮಾಡುವ ಕೆಲಸ",
+      customerService: "ಗ್ರಾಹಕ ಸೇವೆ",
+      teaching: "ಬೋಧನೆ",
+      sales: "ಮಾರಾಟ"
+    }
+  },
+  te: {
+    // Login Page
+    login: {
+      title: "RCA కి స్వాగతం",
+      subtitle: "ప్రారంభించడానికి మీ వివరాలను నమోదు చేయండి",
+      phone: "ఫోన్",
+      email: "ఇమెయిల్",
+      phoneNumber: "ఫోన్ నంబర్",
+      emailAddress: "ఇమెయిల్ చిరునామా",
+      phonePlaceholder: "10 అంకెల నంబర్ నమోదు చేయండి",
+      emailPlaceholder: "మీ ఇమెయిల్ నమోదు చేయండి",
+      continueWithPhone: "ఫోన్‌తో కొనసాగించండి",
+      continueWithEmail: "ఇమెయిల్‌తో కొనసాగించండి",
+      termsText: "కొనసాగించడం ద్వారా, మీరు మా నిబంధనలు మరియు గోప్యతా విధానానికి అంగీకరిస్తున్నారు"
+    },
+    // Language Selector
+    languageSelector: {
+      title: "మీ భాషను ఎంచుకోండి", 
+      subtitle: "కొనసాగించడానికి మీ ఇష్టమైన భాషను ఎంచుకోండి",
+      continue: "కొనసాగించండి"
+    },
+    // Onboarding
+    onboarding: {
+      step: "దశ",
+      of: "లో",
+      complete: "పూర్తి",
+      previous: "మునుపటి",
+      next: "తదుపరి",
+      completeSetup: "సెటప్ పూర్తి చేయండి",
+      welcome: {
+        title: "గ్రామీణ కెరీర్ పాత్‌కు స్వాగతం",
+        subtitle: "అవకాశాలను అన్వేషించండి, నైపుణ్యాలను పెంపొందించండి మరియు గ్రామీణ భారతదేశంలో మీ భవిష్యత్తును సృష్టించండి",
+        features: "✨ ఉచిత నైపుణ్య అభివృద్ధి కోర్సులు\n🎯 వ్యక్తిగతీకరించిన కెరీర్ మార్గదర్శకత్వం\n💼 స్థానిక ఉద్యోగ అవకాశాలు"
+      },
+      personal: {
+        title: "మీ గురించి చెప్పండి",
+        subtitle: "ఇది మీ అనుభవాన్ని వ్యక్తిగతీకరించడంలో సహాయపడుతుంది",
+        fullName: "పూర్తి పేరు",
+        namePlaceholder: "మీ పూర్తి పేరు నమోదు చేయండి",
+        age: "వయస్సు",
+        agePlaceholder: "మీ వయస్సును ఎంచుకోండి",
+        education: "విద్య స్థాయి",
+        educationPlaceholder: "విద్య స్థాయిని ఎంచుకోండి",
+        years: "సంవత్సరాలు"
+      },
+      location: {
+        title: "మీరు ఎక్కడ నుండి వచ్చారు?",
+        subtitle: "మేము మీకు స్థానిక అవకాశాలను చూపిస్తాము",
+        state: "రాష్ట్రం",
+        statePlaceholder: "మీ రాష్ట్రాన్ని ఎంచుకోండి",
+        district: "జిల్లా",
+        districtPlaceholder: "మీ జిల్లాను నమోదు చేయండి",
+        relocate: "మంచి అవకాశాల కోసం నేను స్థలం మార్చడానికి సిద్ధం"
+      },
+      interests: {
+        title: "మీకు ఏమి ఆసక్తి?",
+        subtitle: "మీరు అన్వేషించాలని అనుకునే రంగాలను ఎంచుకోండి"
+      }
+    },
+    // Dashboard
+    dashboard: {
+      welcome: "తిరిగి స్వాగతం",
+      subtitle: "ప్రతిరోజూ నేర్చుకోవడం కొనసాగించండి మరియు మీ నైపుణ్యాలను పెంపొందించండి",
+      progress: {
+        title: "మీ పురోగతి",
+        subtitle: "అద్భుతమైన పనిని కొనసాగించండి!",
+        overall: "మొత్తం పూర్తి",
+        coursesStarted: "ప్రారంభించిన కోర్సులు",
+        certificates: "సర్టిఫికెట్లు",
+        hoursLearned: "నేర్చుకున్న గంటలు"
+      },
+      quickActions: {
+        title: "త్వరిత చర్యలు",
+        continueLearning: "నేర్చుకోవడం కొనసాగించండి",
+        browseJobs: "ఉద్యోగాలను బ్రౌజ్ చేయండి"
+      },
+      tabs: {
+        home: "హోమ్",
+        learn: "నేర్చుకోండి",
+        jobs: "ఉద్యోగాలు",
+        profile: "ప్రొఫైల్"
+      },
+      courses: {
+        title: "నా కోర్సులు",
+        browseAll: "అన్నీ బ్రౌజ్ చేయండి",
+        notStarted: "ప్రారంభించలేదు",
+        inProgress: "పురోగతిలో ఉంది",
+        completed: "పూర్తయింది",
+        progress: "పురోగతి",
+        modules: "మాడ్యూల్స్",
+        startCourse: "కోర్సు ప్రారంభించండి",
+        continue: "కొనసాగించండి"
+      },
+      jobs: {
+        title: "ఉద్యోగ అవకాశాలు",
+        filter: "ఫిల్టర్",
+        skills: "నైపుణ్యాలు",
+        applyNow: "ఇప్పుడే దరఖాస్తు చేయండి"
+      },
+      profile: {
+        title: "ప్రొఫైల్ సమాచారం",
+        name: "పేరు",
+        age: "వయస్సు",
+        education: "విద్య",
+        location: "స్థానం",
+        interests: "ఆసక్తులు",
+        willingToRelocate: "స్థలం మార్చడానికి సిద్ధం",
+        yes: "అవును",
+        no: "లేదు",
+        achievements: "విజయాలు",
+        quickLearner: "త్వరగా నేర్చుకునేవారు",
+        quickLearnerDesc: "మొదటి కోర్సు పూర్తి చేశారు",
+        consistent: "స్థిరమైన",
+        consistentDesc: "7 రోజుల స్ట్రీక్"
+      }
+    },
+    // Interest categories
+    interests: {
+      technology: "సాంకేతికత",
+      agriculture: "వ్యవసాయం",
+      healthcare: "ఆరోగ్య సేవ",
+      business: "వ్యాపారం",
+      education: "విద్య",
+      handicrafts: "హస్తకళలు"
+    },
+    // Education levels
+    educationLevels: {
+      "10th-pass": "10వ తరగతి ఉత్తీర్ణత",
+      "10th-fail": "10వ తరగతి అనుత్తీర్ణత",
+      "11th-pass": "11వ తరగతి ఉత్తీర్ణత",
+      "11th-fail": "11వ తరగతి అనుత్తీర్ణత",
+      "12th-pass": "12వ తరగతి ఉత్తీర్ణత",
+      "12th-fail": "12వ తరగతి అనుత్తీర్ణత",
+      "diploma": "డిప్లొమా",
+      "other": "ఇతర"
+    },
+    // OTP translations
+    otp: {
+      title: "ధృవీకరణ కోడ్‌ను నమోదు చేయండి",
+      subtitle: "మేము 6-అంకెల కోడ్ పంపించాము",
+      enterCode: "6-అంకెల కోడ్‌ను నమోదు చేయండి",
+      verifyCode: "కోడ్‌ను ధృవీకరించండి",
+      resendCode: "కోడ్‌ను మళ్లీ పంపించండి",
+      didntReceive: "కోడ్ రాలేదా?",
+      back: "వెనుకకు",
+      resendIn: "మళ్లీ పంపండి",
+      timeRemaining: "మిగిలిన సమయం",
+      autoFillHint: "మీ బ్రౌజర్ SMS నుండి కోడ్‌ను స్వయంచాలకంగా పూరించవచ్చు"
+    },
+    // Navigation and common UI
+    navigation: {
+      about: "గురించి",
+      partners: "భాగస్వాములు",
+      backToHome: "హోమ్‌కు తిరిగి వెళ్లండి",
+      logout: "లాగ్ అవుట్",
+      editProfile: "ప్రొఫైల్ సవరించండి",
+      filter: "ఫిల్టర్",
+      navigation: "నావిగేషన్"
+    },
+    // Onboarding step 3 - Career Information
+    career: {
+      title: "కెరీర్ సమాచారం",
+      subtitle: "మీ ప్రస్తుత పాత్ర మరియు కెరీర్ లక్ష్యాల గురించి చెప్పండి",
+      currentRole: "ప్రస్తుత పాత్ర/ఉద్యోగం",
+      currentRolePlaceholder: "ఉదా., రైతు, విద్యార్థి, దుకాణ సహాయకుడు, మొదలైనవి.",
+      currentSkills: "ప్రస్తుత నైపుణ్యాలు (వర్తించే అన్నింటిని ఎంచుకోండి)",
+      additionalSkills: "అదనపు నైపుణ్యాలు (ఐచ్ఛికం)",
+      additionalSkillsPlaceholder: "మీకు ఉన్న ఇతర నైపుణ్యాలను జోడించండి (ఉదా., వంట, డ్రైవింగ్, శిల్పకళలు, మొదలైనవి)",
+      desiredJob: "మీరు మారాలని అనుకునే ఉద్యోగం",
+      desiredJobPlaceholder: "ఉదా., డిజిటల్ మార్కెటింగ్, కంప్యూటర్ ఆపరేటర్, బోధన, మొదలైనవి."
+    },
+    // Skills
+    skills: {
+      communication: "కమ్యూనికేషన్",
+      computer: "కంప్యూటర్ నైపుణ్యాలు", 
+      leadership: "నాయకత్వం",
+      problemSolving: "సమస్య పరిష్కారం",
+      manualWork: "మాన్యువల్ వర్క్",
+      customerService: "కస్టమర్ సర్వీస్",
+      teaching: "బోధన",
+      sales: "అమ్మకాలు"
+    }
+  }
+} as const;
+
+export type Language = keyof typeof translations;
+export type TranslationKey = keyof typeof translations.en;
+
+export function getTranslation(language: Language, key: string): string {
+  const keys = key.split('.');
+  let value: any = translations[language] || translations.en;
+  
+  for (const k of keys) {
+    value = value?.[k];
+    if (value === undefined) {
+      // Fallback to English if translation not found
+      value = translations.en;
+      for (const fallbackKey of keys) {
+        value = value?.[fallbackKey];
+        if (value === undefined) break;
+      }
+      break;
+    }
+  }
+  
+  return value || key;
+}
