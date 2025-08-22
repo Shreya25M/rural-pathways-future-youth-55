@@ -1,17 +1,19 @@
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Target, Users, Award, TrendingUp } from "lucide-react";
+import { getTranslation, type Language } from "@/lib/translations";
 
 interface AboutPageProps {
   language?: string;
 }
 
 export function AboutPage({ language = 'en' }: AboutPageProps) {
+  const t = (key: string) => getTranslation(language as Language, key);
   return (
     <div className="space-y-6">
       <div>
-        <h2 className="text-2xl font-bold mb-2">About Us</h2>
+        <h2 className="text-2xl font-bold mb-2">{t('about.title')}</h2>
         <p className="text-muted-foreground">
-          Rural Career Path (RCP): Turning aspirations into opportunities.
+          {t('about.subtitle')}
         </p>
       </div>
 
@@ -19,7 +21,7 @@ export function AboutPage({ language = 'en' }: AboutPageProps) {
       <Card>
         <CardContent className="p-6">
           <p className="text-muted-foreground leading-relaxed text-lg">
-            At RCP, we believe that talent is universal, but opportunities are not. Millions of rural youth face barriers such as lack of career guidance, limited access to skills, and fewer job opportunities. We exist to change that by bridging the gap between ambition and opportunity.
+            {t('about.introduction')}
           </p>
         </CardContent>
       </Card>
@@ -29,12 +31,12 @@ export function AboutPage({ language = 'en' }: AboutPageProps) {
         <CardHeader>
           <CardTitle className="flex items-center">
             <Target className="w-5 h-5 mr-2" />
-            Our Vision
+            {t('about.visionTitle')}
           </CardTitle>
         </CardHeader>
         <CardContent>
           <p className="text-muted-foreground leading-relaxed">
-            To empower rural youth with equal access to career guidance, skills, and opportunities, enabling them to achieve economic independence and build dignified, aspirational futures.
+            {t('about.vision')}
           </p>
         </CardContent>
       </Card>
@@ -44,12 +46,12 @@ export function AboutPage({ language = 'en' }: AboutPageProps) {
         <CardHeader>
           <CardTitle className="flex items-center">
             <Users className="w-5 h-5 mr-2" />
-            Our Mission
+            {t('about.missionTitle')}
           </CardTitle>
         </CardHeader>
         <CardContent>
           <p className="text-muted-foreground leading-relaxed">
-            To bridge the gap between ambition and opportunity by providing personalized learning roadmaps, accessible training, mentorship, and strong industry linkages, ensuring every rural learner can transition into meaningful and sustainable careers.
+            {t('about.mission')}
           </p>
         </CardContent>
       </Card>
@@ -57,51 +59,31 @@ export function AboutPage({ language = 'en' }: AboutPageProps) {
       {/* What We Address */}
       <Card>
         <CardHeader>
-          <CardTitle>Challenges We Address</CardTitle>
+          <CardTitle>{t('about.challengesTitle')}</CardTitle>
         </CardHeader>
         <CardContent>
           <div className="space-y-4">
             <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
               <div className="space-y-3">
-                <h4 className="font-semibold text-destructive">Current Challenges</h4>
+                <h4 className="font-semibold text-destructive">{t('about.currentChallenges')}</h4>
                 <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-destructive rounded-full mr-2 mt-2 flex-shrink-0"></span>
-                    High dropout rates from formal education
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-destructive rounded-full mr-2 mt-2 flex-shrink-0"></span>
-                    Low employability due to lack of relevant skills
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-destructive rounded-full mr-2 mt-2 flex-shrink-0"></span>
-                    Limited career guidance and awareness
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-destructive rounded-full mr-2 mt-2 flex-shrink-0"></span>
-                    Digital access gaps in rural areas
-                  </li>
+                  {t('about.challenges')?.split(',').map((challenge, index) => (
+                    <li key={index} className="flex items-start">
+                      <span className="w-2 h-2 bg-destructive rounded-full mr-2 mt-2 flex-shrink-0"></span>
+                      {challenge.trim()}
+                    </li>
+                  ))}
                 </ul>
               </div>
               <div className="space-y-3">
-                <h4 className="font-semibold text-emerald-600">Our Solutions</h4>
+                <h4 className="font-semibold text-emerald-600">{t('about.ourSolutions')}</h4>
                 <ul className="space-y-2 text-sm text-muted-foreground">
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-emerald-500 rounded-full mr-2 mt-2 flex-shrink-0"></span>
-                    Mobile-friendly, multilingual content
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-emerald-500 rounded-full mr-2 mt-2 flex-shrink-0"></span>
-                    Integration with government schemes (PMKVY)
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-emerald-500 rounded-full mr-2 mt-2 flex-shrink-0"></span>
-                    Personalized career roadmaps
-                  </li>
-                  <li className="flex items-start">
-                    <span className="w-2 h-2 bg-emerald-500 rounded-full mr-2 mt-2 flex-shrink-0"></span>
-                    Partnership with local NGOs for trust
-                  </li>
+                  {t('about.solutions')?.split(',').map((solution, index) => (
+                    <li key={index} className="flex items-start">
+                      <span className="w-2 h-2 bg-emerald-500 rounded-full mr-2 mt-2 flex-shrink-0"></span>
+                      {solution.trim()}
+                    </li>
+                  ))}
                 </ul>
               </div>
             </div>
@@ -112,25 +94,18 @@ export function AboutPage({ language = 'en' }: AboutPageProps) {
       {/* What We Offer */}
       <Card>
         <CardContent className="p-6">
-          <h2 className="text-xl font-bold text-emerald-800 mb-4">What We Offer</h2>
+          <h2 className="text-xl font-bold text-emerald-800 mb-4">{t('about.whatWeOfferTitle')}</h2>
           <p className="text-muted-foreground mb-6">
-            We address critical challenges such as high dropout rates, low employability, limited career guidance, 
-            and digital access gaps in rural areas.
+            {t('about.whatWeOfferDesc')}
           </p>
           
           <div className="space-y-3">
-            <div className="flex items-center">
-              <span className="w-2 h-2 bg-emerald-500 rounded-full mr-3"></span>
-              <span className="text-sm">Mobile-friendly, multilingual content accessible anywhere</span>
-            </div>
-            <div className="flex items-center">
-              <span className="w-2 h-2 bg-emerald-500 rounded-full mr-3"></span>
-              <span className="text-sm">Integration with government schemes like PMKVY</span>
-            </div>
-            <div className="flex items-center">
-              <span className="w-2 h-2 bg-emerald-500 rounded-full mr-3"></span>
-              <span className="text-sm">Personalized career roadmaps and skill-based training</span>
-            </div>
+            {t('about.offerFeatures')?.split(',').map((feature, index) => (
+              <div key={index} className="flex items-center">
+                <span className="w-2 h-2 bg-emerald-500 rounded-full mr-3"></span>
+                <span className="text-sm">{feature.trim()}</span>
+              </div>
+            ))}
           </div>
         </CardContent>
       </Card>
@@ -140,27 +115,25 @@ export function AboutPage({ language = 'en' }: AboutPageProps) {
         <CardHeader>
           <CardTitle className="flex items-center">
             <Award className="w-5 h-5 mr-2" />
-            Key Features
+            {t('about.keyFeaturesTitle')}
           </CardTitle>
         </CardHeader>
         <CardContent>
           <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
             <div>
-              <h4 className="font-semibold mb-2 text-primary">Skill Development</h4>
+              <h4 className="font-semibold mb-2 text-primary">{t('about.skillDevelopmentTitle')}</h4>
               <ul className="space-y-1 text-sm text-muted-foreground">
-                <li>• Digital literacy training</li>
-                <li>• Language and communication skills</li>
-                <li>• Technical and vocational training</li>
-                <li>• Soft skills development</li>
+                {t('about.skillFeatures')?.split(',').map((skill, index) => (
+                  <li key={index}>• {skill.trim()}</li>
+                ))}
               </ul>
             </div>
             <div>
-              <h4 className="font-semibold mb-2 text-primary">Career Support</h4>
+              <h4 className="font-semibold mb-2 text-primary">{t('about.careerSupportTitle')}</h4>
               <ul className="space-y-1 text-sm text-muted-foreground">
-                <li>• Personalized career roadmaps</li>
-                <li>• Job matching and placement</li>
-                <li>• Interview preparation</li>
-                <li>• Mentorship programs</li>
+                {t('about.careerFeatures')?.split(',').map((feature, index) => (
+                  <li key={index}>• {feature.trim()}</li>
+                ))}
               </ul>
             </div>
           </div>
@@ -172,12 +145,12 @@ export function AboutPage({ language = 'en' }: AboutPageProps) {
         <CardHeader>
           <CardTitle className="flex items-center">
             <Users className="w-5 h-5 mr-2" />
-            Our Partners
+            {t('about.partnersTitle')}
           </CardTitle>
         </CardHeader>
         <CardContent>
           <p className="text-muted-foreground mb-6">
-            We collaborate with leading institutions and organizations to provide comprehensive career development solutions.
+            {t('about.partnersDesc')}
           </p>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
             <div className="text-center p-4 border rounded-lg">
@@ -214,23 +187,23 @@ export function AboutPage({ language = 'en' }: AboutPageProps) {
       {/* Contact Information */}
       <Card>
         <CardHeader>
-          <CardTitle>Contact Us</CardTitle>
+          <CardTitle>{t('about.contactTitle')}</CardTitle>
         </CardHeader>
         <CardContent>
           <div className="space-y-4">
             <div>
-              <h4 className="font-semibold mb-2">Get in Touch</h4>
+              <h4 className="font-semibold mb-2">{t('about.getInTouch')}</h4>
               <p className="text-muted-foreground mb-4">
-                For inquiries, support, or partnership opportunities, reach out to us:
+                {t('about.contactDesc')}
               </p>
             </div>
             <div className="space-y-2">
               <div className="flex items-center space-x-3">
-                <span className="font-medium">Phone:</span>
+                <span className="font-medium">{t('about.phone')}</span>
                 <span>8147555359</span>
               </div>
               <div className="flex items-center space-x-3">
-                <span className="font-medium">Email:</span>
+                <span className="font-medium">{t('about.email')}</span>
                 <span>rural@gmail.com</span>
               </div>
             </div>
@@ -241,10 +214,9 @@ export function AboutPage({ language = 'en' }: AboutPageProps) {
       {/* Call to Action */}
       <Card className="bg-gradient-to-r from-primary/5 to-primary/10 border-primary/20">
         <CardContent className="p-6 text-center">
-          <h3 className="text-lg font-semibold mb-2">Join Our Community</h3>
+          <h3 className="text-lg font-semibold mb-2">{t('about.joinCommunityTitle')}</h3>
           <p className="text-muted-foreground">
-            If you want to build your career and contribute to rural development, you are welcome to join our platform. 
-            You can participate as a learner, mentor, or community partner based on available opportunities and your interests.
+            {t('about.joinCommunityDesc')}
           </p>
         </CardContent>
       </Card>

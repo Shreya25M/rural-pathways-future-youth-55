@@ -4,6 +4,7 @@ import { Badge } from "@/components/ui/badge";
 import { Button } from "@/components/ui/button";
 import { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } from "@/components/ui/select";
 import { MapPin, Clock, Search, ExternalLink, Briefcase, Filter, Package } from "lucide-react";
+import { getTranslation, type Language } from "@/lib/translations";
 
 interface JobPackage {
   id: string;
@@ -13,26 +14,26 @@ interface JobPackage {
   jobTypes: string[];
 }
 
-const jobPackages: JobPackage[] = [
+const getJobPackages = (t: (key: string) => string): JobPackage[] => [
   {
     id: 'basic',
-    name: 'Basic Package',
-    description: 'Entry-level opportunities for beginners',
-    features: ['Entry-level positions', 'Basic skills required', 'Training provided'],
+    name: t('dashboard.jobs.basicPackage'),
+    description: t('dashboard.jobs.basicDesc'),
+    features: [t('dashboard.jobs.entryLevel'), t('dashboard.jobs.basicSkills'), t('dashboard.jobs.trainingProvided')],
     jobTypes: ['entry-level', 'internship', 'fresher']
   },
   {
     id: 'premium',
-    name: 'Premium Package',
-    description: 'Mid-level opportunities with better pay',
-    features: ['Mid-level positions', 'Competitive salary', 'Growth opportunities'],
+    name: t('dashboard.jobs.premiumPackage'),
+    description: t('dashboard.jobs.premiumDesc'),
+    features: [t('dashboard.jobs.midLevel'), t('dashboard.jobs.competitiveSalary'), t('dashboard.jobs.growthOpportunities')],
     jobTypes: ['mid-level', 'experienced', 'full-time']
   },
   {
     id: 'enterprise',
-    name: 'Enterprise Package',
-    description: 'Senior roles with top companies',
-    features: ['Senior positions', 'High salary', 'Leadership roles'],
+    name: t('dashboard.jobs.enterprisePackage'),
+    description: t('dashboard.jobs.enterpriseDesc'),
+    features: [t('dashboard.jobs.seniorPositions'), t('dashboard.jobs.highSalary'), t('dashboard.jobs.leadershipRoles')],
     jobTypes: ['senior', 'lead', 'manager']
   }
 ];
@@ -153,6 +154,8 @@ interface JobsPageProps {
 }
 
 export function JobsPage({ language = 'en', showFilters = false }: JobsPageProps) {
+  const t = (key: string) => getTranslation(language as Language, key);
+  const jobPackages = getJobPackages(t);
   const [jobs, setJobs] = useState(frontendJobs);
   const [showMore, setShowMore] = useState(false);
   const [lastUpdated, setLastUpdated] = useState(new Date());
@@ -228,28 +231,27 @@ export function JobsPage({ language = 'en', showFilters = false }: JobsPageProps
         <CardContent className="p-6">
           <div className="flex items-center gap-3 mb-4">
             <Briefcase className="w-8 h-8 text-blue-600" />
-            <h2 className="text-2xl font-bold text-blue-800">Frontend Development Opportunities</h2>
+            <h2 className="text-2xl font-bold text-blue-800">{t('dashboard.jobs.frontendOpportunities')}</h2>
           </div>
           <p className="text-blue-700 mb-4">
-            Launch your career in frontend development with exciting opportunities from top companies. 
-            Our skills training program prepares you for real-world projects and modern web development challenges.
+            {t('dashboard.jobs.launchCareer')}
           </p>
           <div className="space-y-2 text-sm text-blue-600">
             <div className="flex items-center">
               <span className="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>
-              Remote and on-site opportunities available
+              {t('dashboard.jobs.remoteAvailable')}
             </div>
             <div className="flex items-center">
               <span className="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>
-              Entry-level to senior positions
+              {t('dashboard.jobs.entryToSenior')}
             </div>
             <div className="flex items-center">
               <span className="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>
-              Competitive salaries and growth opportunities
+              {t('dashboard.jobs.competitiveSalary')}
             </div>
             <div className="flex items-center">
               <span className="w-2 h-2 bg-blue-500 rounded-full mr-2"></span>
-              Work with modern technologies and frameworks
+              {t('dashboard.jobs.modernTech')}
             </div>
           </div>
         </CardContent>
@@ -257,9 +259,9 @@ export function JobsPage({ language = 'en', showFilters = false }: JobsPageProps
 
       <div className="flex justify-between items-center">
         <div>
-          <h3 className="text-xl font-bold">Frontend Development Jobs</h3>
+          <h3 className="text-xl font-bold">{t('dashboard.jobs.frontendJobs')}</h3>
           <p className="text-sm text-muted-foreground">
-            Last updated: {lastUpdated.toLocaleTimeString()}
+            {t('dashboard.jobs.lastUpdated')} {lastUpdated.toLocaleTimeString()}
           </p>
         </div>
         <div className="flex gap-2">
@@ -270,14 +272,14 @@ export function JobsPage({ language = 'en', showFilters = false }: JobsPageProps
               onClick={handleFilterToggle}
             >
               <Filter className="w-4 h-4 mr-1" />
-              Filter Options
+              {t('dashboard.jobs.filter')}
             </Button>
             
             {showPackages && (
               <div className="absolute top-12 right-0 w-80 bg-white rounded-lg shadow-lg border border-border p-4 z-50">
                 <h4 className="font-semibold mb-3 flex items-center">
                   <Package className="w-4 h-4 mr-2" />
-                  Select Job Package
+                  {t('dashboard.jobs.packages')}
                 </h4>
                 <div className="space-y-3">
                   {jobPackages.map((pkg) => (
@@ -292,7 +294,7 @@ export function JobsPage({ language = 'en', showFilters = false }: JobsPageProps
                         <div className="flex justify-between items-center">
                           <h5 className="font-medium text-sm">{pkg.name}</h5>
                           <Badge variant={selectedPackage === pkg.id ? "default" : "outline"} className="text-xs">
-                            {selectedPackage === pkg.id ? 'Selected' : 'Select'}
+                            {selectedPackage === pkg.id ? t('dashboard.jobs.selected') : t('dashboard.jobs.select')}
                           </Badge>
                         </div>
                         <p className="text-xs text-muted-foreground">{pkg.description}</p>
@@ -313,7 +315,7 @@ export function JobsPage({ language = 'en', showFilters = false }: JobsPageProps
                     onClick={() => handlePackageSelect('')}
                     className="w-full"
                   >
-                    Clear Selection
+                    {t('dashboard.jobs.clearSelection')}
                   </Button>
                 </div>
               </div>
@@ -321,7 +323,7 @@ export function JobsPage({ language = 'en', showFilters = false }: JobsPageProps
           </div>
           
           <Button size="sm" onClick={handleBrowseJobs} className="bg-primary hover:bg-primary/90">
-            {showMore ? "Show Less" : "Browse More Jobs"}
+            {showMore ? t('dashboard.jobs.showLess') : t('dashboard.jobs.browseMore')}
             <ExternalLink className="w-4 h-4 ml-1" />
           </Button>
         </div>
@@ -355,18 +357,18 @@ export function JobsPage({ language = 'en', showFilters = false }: JobsPageProps
                 
                 <div className="space-y-2">
                   <div>
-                    <span className="text-sm font-medium text-primary">Education:</span>
+                    <span className="text-sm font-medium text-primary">{t('dashboard.jobs.education')}</span>
                     <p className="text-sm text-muted-foreground mt-1">{job.education}</p>
                   </div>
                   
                   <div>
-                    <span className="text-sm font-medium text-primary">Experience:</span>
+                    <span className="text-sm font-medium text-primary">{t('dashboard.jobs.experience')}</span>
                     <p className="text-sm text-muted-foreground mt-1">{job.experience}</p>
                   </div>
 
                   {job.skills && (
                     <div>
-                      <span className="text-sm font-medium text-primary">Required Skills:</span>
+                      <span className="text-sm font-medium text-primary">{t('dashboard.jobs.requiredSkills')}</span>
                       <div className="flex flex-wrap gap-1 mt-1">
                         {job.skills.map((skill, index) => (
                           <Badge key={index} variant="outline" className="text-xs bg-blue-50 text-blue-700 border-blue-200">
@@ -382,10 +384,10 @@ export function JobsPage({ language = 'en', showFilters = false }: JobsPageProps
               <div className="flex justify-between items-center pt-4 border-t">
                 <div className="text-sm text-muted-foreground">
                   <Clock className="w-4 h-4 inline mr-1" />
-                  Last Date: {job.lastDate}
+                  {t('dashboard.jobs.lastDate')} {job.lastDate}
                 </div>
                 <Button size="sm" className="bg-primary hover:bg-primary/90 text-white">
-                  Apply Now
+                  {t('dashboard.jobs.applyNow')}
                   <ExternalLink className="w-4 h-4 ml-1" />
                 </Button>
               </div>

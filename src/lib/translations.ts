@@ -213,6 +213,62 @@ export const translations = {
       "diploma": "Diploma",
       "other": "Other"
     },
+    // About section
+    about: {
+      title: "About Us",
+      subtitle: "Rural Career Path (RCP): Turning aspirations into opportunities.",
+      introduction: "At RCP, we believe that talent is universal, but opportunities are not. Millions of rural youth face barriers such as lack of career guidance, limited access to skills, and fewer job opportunities. We exist to change that by bridging the gap between ambition and opportunity.",
+      visionTitle: "Our Vision",
+      vision: "To empower rural youth with equal access to career guidance, skills, and opportunities, enabling them to achieve economic independence and build dignified, aspirational futures.",
+      missionTitle: "Our Mission",
+      mission: "To bridge the gap between ambition and opportunity by providing personalized learning roadmaps, accessible training, mentorship, and strong industry linkages, ensuring every rural learner can transition into meaningful and sustainable careers.",
+      challengesTitle: "Challenges We Address",
+      currentChallenges: "Current Challenges",
+      ourSolutions: "Our Solutions",
+      challenges: [
+        "High dropout rates from formal education",
+        "Low employability due to lack of relevant skills", 
+        "Limited career guidance and awareness",
+        "Digital access gaps in rural areas"
+      ],
+      solutions: [
+        "Mobile-friendly, multilingual content",
+        "Integration with government schemes (PMKVY)",
+        "Personalized career roadmaps", 
+        "Partnership with local NGOs for trust"
+      ],
+      whatWeOfferTitle: "What We Offer",
+      whatWeOfferDesc: "We address critical challenges such as high dropout rates, low employability, limited career guidance, and digital access gaps in rural areas.",
+      offerFeatures: [
+        "Mobile-friendly, multilingual content accessible anywhere",
+        "Integration with government schemes like PMKVY",
+        "Personalized career roadmaps and skill-based training"
+      ],
+      keyFeaturesTitle: "Key Features",
+      skillDevelopmentTitle: "Skill Development",
+      skillFeatures: [
+        "Digital literacy training",
+        "Language and communication skills", 
+        "Technical and vocational training",
+        "Soft skills development"
+      ],
+      careerSupportTitle: "Career Support", 
+      careerFeatures: [
+        "Personalized career roadmaps",
+        "Job matching and placement",
+        "Interview preparation",
+        "Mentorship programs"
+      ],
+      partnersTitle: "Our Partners",
+      partnersDesc: "We collaborate with leading institutions and organizations to provide comprehensive career development solutions.",
+      contactTitle: "Contact Us",
+      getInTouch: "Get in Touch",
+      contactDesc: "For inquiries, support, or partnership opportunities, reach out to us:",
+      phone: "Phone:",
+      email: "Email:",
+      joinCommunityTitle: "Join Our Community", 
+      joinCommunityDesc: "If you want to build your career and contribute to rural development, you are welcome to join our platform. You can participate as a learner, mentor, or community partner based on available opportunities and your interests."
+    },
     // Navigation and common UI
     navigation: {
       about: "About",
@@ -373,18 +429,45 @@ export const translations = {
       jobs: {
         title: "नौकरी के अवसर",
         filter: "फिल्टर विकल्प",
+        packages: "पैकेज चुनें",
+        basicPackage: "बेसिक पैकेज",
+        premiumPackage: "प्रीमियम पैकेज",
+        enterprisePackage: "एंटरप्राइज़ पैकेज",
         skills: "कौशल",
         applyNow: "अभी आवेदन करें",
         frontendOpportunities: "फ्रंटएंड डेवलपमेंट के अवसर",
-        launchCareer: "शीर्ष कंपनियों के साथ रोमांचक अवसरों के साथ फ्रंटएंड डेवलपमेंट में अपना करियर शुरू करें।",
+        launchCareer: "शीर्ष कंपनियों के साथ रोमांचक अवसरों के साथ फ्रंटएंड डेवलपमेंट में अपना करियर शुरू करें। हमारा स्किल्स ट्रेनिंग प्रोग्राम आपको वास्तविक दुनिया की परियोजनाओं और आधुनिक वेब डेवलपमेंट चुनौतियों के लिए तैयार करता है।",
+        remoteAvailable: "रिमोट और ऑन-साइट अवसर उपलब्ध",
+        entryToSenior: "एंट्री-लेवल से सीनियर पोजीशन तक",
+        competitiveSalary: "प्रतिस्पर्धी वेतन और विकास के अवसर",
+        modernTech: "आधुनिक तकनीकों और फ्रेमवर्क के साथ काम करें",
         frontendJobs: "फ्रंटएंड डेवलपमेंट नौकरियां",
         lastUpdated: "अंतिम बार अपडेट किया गया:",
+        showMore: "अधिक नौकरियां दिखाएं",
+        showLess: "कम दिखाएं",
         browseMore: "अधिक नौकरियां देखें",
         location: "स्थान:",
         education: "शिक्षा:",
         experience: "अनुभव:",
         requiredSkills: "आवश्यक कौशल:",
-        lastDate: "अंतिम तिथि:"
+        lastDate: "अंतिम तिथि:",
+        salary: "वेतन:",
+        fullTime: "पूर्णकालिक",
+        internship: "इंटर्नशिप",
+        basicDesc: "नौसिखियों के लिए एंट्री-लेवल अवसर",
+        premiumDesc: "बेहतर वेतन के साथ मिड-लेवल अवसर",
+        enterpriseDesc: "शीर्ष कंपनियों के साथ सीनियर भूमिकाएं",
+        entryLevel: "एंट्री-लेवल पोजीशन",
+        basicSkills: "बुनियादी कौशल आवश्यक",
+        trainingProvided: "प्रशिक्षण प्रदान किया जाता है",
+        midLevel: "मिड-लेवल पोजीशन",
+        growthOpportunities: "विकास के अवसर",
+        seniorPositions: "सीनियर पोजीशन",
+        highSalary: "उच्च वेतन",
+        leadershipRoles: "नेतृत्व भूमिकाएं",
+        selected: "चयनित",
+        select: "चुनें",
+        clearSelection: "चयन साफ़ करें"
       },
       profile: {
         title: "प्रोफ़ाइल जानकारी",
@@ -433,6 +516,62 @@ export const translations = {
       "12th-fail": "12वीं फेल",
       "diploma": "डिप्लोमा",
       "other": "अन्य"
+    },
+    // About section
+    about: {
+      title: "हमारे बारे में",
+      subtitle: "ग्रामीण करियर पाथ (RCP): आकांक्षाओं को अवसरों में बदलना।",
+      introduction: "RCP में, हमारा मानना है कि प्रतिभा सार्वभौमिक है, लेकिन अवसर नहीं हैं। लाखों ग्रामीण युवा करियर मार्गदर्शन की कमी, कौशल तक सीमित पहुंच, और कम नौकरी के अवसरों जैसी बाधाओं का सामना करते हैं। हम इसे बदलने के लिए महत्वाकांक्षा और अवसर के बीच की खाई को पाटकर मौजूद हैं।",
+      visionTitle: "हमारा विजन",
+      vision: "ग्रामीण युवाओं को करियर मार्गदर्शन, कौशल और अवसरों तक समान पहुंच के साथ सशक्त बनाना, उन्हें आर्थिक स्वतंत्रता हासिल करने और सम्मानजनक, आकांक्षापूर्ण भविष्य बनाने में सक्षम बनाना।",
+      missionTitle: "हमारा मिशन",
+      mission: "व्यक्तिगत शिक्षण रोडमैप, सुलभ प्रशिक्षण, मेंटरशिप, और मजबूत उद्योग संबंध प्रदान करके महत्वाकांक्षा और अवसर के बीच की खाई को पाटना, यह सुनिश्चित करना कि हर ग्रामीण शिक्षार्थी अर्थपूर्ण और टिकाऊ करियर में संक्रमण कर सके।",
+      challengesTitle: "हम जिन चुनौतियों का समाधान करते हैं",
+      currentChallenges: "वर्तमान चुनौतियां",
+      ourSolutions: "हमारे समाधान",
+      challenges: [
+        "औपचारिक शिक्षा से उच्च ड्रॉपआउट दरें",
+        "प्रासंगिक कौशल की कमी के कारण कम रोजगारक्षमता",
+        "सीमित करियर मार्गदर्शन और जागरूकता",
+        "ग्रामीण क्षेत्रों में डिजिटल पहुंच की कमी"
+      ],
+      solutions: [
+        "मोबाइल-फ्रेंडली, बहुभाषी सामग्री",
+        "सरकारी योजनाओं के साथ एकीकरण (PMKVY)",
+        "व्यक्तिगत करियर रोडमैप",
+        "विश्वास के लिए स्थानीय NGOs के साथ साझेदारी"
+      ],
+      whatWeOfferTitle: "हम क्या पेश करते हैं",
+      whatWeOfferDesc: "हम उच्च ड्रॉपआउट दरों, कम रोजगारक्षमता, सीमित करियर मार्गदर्शन, और ग्रामीण क्षेत्रों में डिजिटल पहुंच की कमी जैसी महत्वपूर्ण चुनौतियों का समाधान करते हैं।",
+      offerFeatures: [
+        "कहीं भी पहुंच योग्य मोबाइल-फ्रेंडली, बहुभाषी सामग्री",
+        "PMKVY जैसी सरकारी योजनाओं के साथ एकीकरण",
+        "व्यक्तिगत करियर रोडमैप और कौशल-आधारित प्रशिक्षण"
+      ],
+      keyFeaturesTitle: "मुख्य विशेषताएं",
+      skillDevelopmentTitle: "कौशल विकास",
+      skillFeatures: [
+        "डिजिटल साक्षरता प्रशिक्षण",
+        "भाषा और संचार कौशल",
+        "तकनीकी और व्यावसायिक प्रशिक्षण",
+        "सॉफ्ट स्किल्स विकास"
+      ],
+      careerSupportTitle: "करियर सहायता",
+      careerFeatures: [
+        "व्यक्तिगत करियर रोडमैप",
+        "जॉब मैचिंग और प्लेसमेंट",
+        "इंटरव्यू तैयारी",
+        "मेंटरशिप कार्यक्रम"
+      ],
+      partnersTitle: "हमारे साझेदार",
+      partnersDesc: "हम व्यापक करियर विकास समाधान प्रदान करने के लिए अग्रणी संस्थानों और संगठनों के साथ सहयोग करते हैं।",
+      contactTitle: "संपर्क करें",
+      getInTouch: "संपर्क में रहें",
+      contactDesc: "पूछताछ, सहायता, या साझेदारी के अवसरों के लिए, हमसे संपर्क करें:",
+      phone: "फोन:",
+      email: "ईमेल:",
+      joinCommunityTitle: "हमारे समुदाय में शामिल हों",
+      joinCommunityDesc: "यदि आप अपना करियर बनाना चाहते हैं और ग्रामीण विकास में योगदान देना चाहते हैं, तो आप हमारे प्लेटफॉर्म में शामिल होने के लिए स्वागत हैं। आप उपलब्ध अवसरों और अपनी रुचियों के आधार पर एक शिक्षार्थी, मेंटर, या समुदायिक साझेदार के रूप में भाग ले सकते हैं।"
     },
     // Navigation and common UI
     navigation: {
@@ -577,9 +716,46 @@ export const translations = {
       },
       jobs: {
         title: "ಉದ್ಯೋಗ ಅವಕಾಶಗಳು",
-        filter: "ಫಿಲ್ಟರ್",
+        filter: "ಫಿಲ್ಟರ್ ಆಯ್ಕೆಗಳು",
+        packages: "ಪ್ಯಾಕೇಜ್ ಆಯ್ಕೆಮಾಡಿ",
+        basicPackage: "ಬೇಸಿಕ್ ಪ್ಯಾಕೇಜ್",
+        premiumPackage: "ಪ್ರೀಮಿಯಂ ಪ್ಯಾಕೇಜ್",
+        enterprisePackage: "ಎಂಟರ್‌ಪ್ರೈಸ್ ಪ್ಯಾಕೇಜ್",
         skills: "ಕೌಶಲ್ಯಗಳು",
-        applyNow: "ಈಗ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ"
+        applyNow: "ಈಗ ಅರ್ಜಿ ಸಲ್ಲಿಸಿ",
+        frontendOpportunities: "ಫ್ರಂಟ್‌ಎಂಡ್ ಡೆವಲಪ್‌ಮೆಂಟ್ ಅವಕಾಶಗಳು",
+        launchCareer: "ಪ್ರಮುಖ ಕಂಪನಿಗಳಿಂದ ರೋಚಕ ಅವಕಾಶಗಳೊಂದಿಗೆ ಫ್ರಂಟ್‌ಎಂಡ್ ಡೆವಲಪ್‌ಮೆಂಟ್‌ನಲ್ಲಿ ನಿಮ್ಮ ವೃತ್ತಿಜೀವನವನ್ನು ಪ್ರಾರಂಭಿಸಿ।",
+        remoteAvailable: "ದೂರಸ್ಥ ಮತ್ತು ಸೈಟ್‌ನಲ್ಲಿ ಅವಕಾಶಗಳು ಲಭ್ಯ",
+        entryToSenior: "ಪ್ರವೇಶ ಹಂತದಿಂದ ಹಿರಿಯ ಸ್ಥಾನಗಳವರೆಗೆ",
+        competitiveSalary: "ಸ್ಪರ್ಧಾತ್ಮಕ ಸಂಬಳ ಮತ್ತು ಬೆಳವಣಿಗೆಯ ಅವಕಾಶಗಳು",
+        modernTech: "ಆಧುನಿಕ ತಂತ್ರಜ್ಞಾನಗಳು ಮತ್ತು ಫ್ರೇಮ್‌ವರ್ಕ್‌ಗಳೊಂದಿಗೆ ಕೆಲಸ ಮಾಡಿ",
+        frontendJobs: "ಫ್ರಂಟ್‌ಎಂಡ್ ಡೆವಲಪ್‌ಮೆಂಟ್ ಉದ್ಯೋಗಗಳು",
+        lastUpdated: "ಕೊನೆಯದಾಗಿ ನವೀಕರಿಸಲಾಗಿದೆ:",
+        showMore: "ಹೆಚ್ಚಿನ ಉದ್ಯೋಗಗಳನ್ನು ತೋರಿಸಿ",
+        showLess: "ಕಡಿಮೆ ತೋರಿಸಿ",
+        browseMore: "ಹೆಚ್ಚಿನ ಉದ್ಯೋಗಗಳನ್ನು ಬ್ರೌಸ್ ಮಾಡಿ",
+        location: "ಸ್ಥಳ:",
+        education: "ಶಿಕ್ಷಣ:",
+        experience: "ಅನುಭವ:",
+        requiredSkills: "ಅಗತ್ಯವಿರುವ ಕೌಶಲ್ಯಗಳು:",
+        lastDate: "ಅಂತಿಮ ದಿನಾಂಕ:",
+        salary: "ಸಂಬಳ:",
+        fullTime: "ಪೂರ್ಣಕಾಲಿಕ",
+        internship: "ಇಂಟರ್ನ್‌ಶಿಪ್",
+        basicDesc: "ಹೊಸಬರಿಗೆ ಪ್ರವೇಶ ಹಂತದ ಅವಕಾಶಗಳು",
+        premiumDesc: "ಉತ್ತಮ ಸಂಬಳದೊಂದಿಗೆ ಮಧ್ಯಮ ಹಂತದ ಅವಕಾಶಗಳು",
+        enterpriseDesc: "ಪ್ರಮುಖ ಕಂಪನಿಗಳೊಂದಿಗೆ ಹಿರಿಯ ಪಾತ್ರಗಳು",
+        entryLevel: "ಪ್ರವೇಶ ಹಂತದ ಸ್ಥಾನಗಳು",
+        basicSkills: "ಮೂಲಭೂತ ಕೌಶಲ್ಯಗಳು ಅಗತ್ಯ",
+        trainingProvided: "ತರಬೇತಿ ಒದಗಿಸಲಾಗುತ್ತದೆ",
+        midLevel: "ಮಧ್ಯಮ ಹಂತದ ಸ್ಥಾನಗಳು",
+        growthOpportunities: "ಬೆಳವಣಿಗೆಯ ಅವಕಾಶಗಳು",
+        seniorPositions: "ಹಿರಿಯ ಸ್ಥಾನಗಳು",
+        highSalary: "ಉತ್ತಮ ಸಂಬಳ",
+        leadershipRoles: "ನಾಯಕತ್ವದ ಪಾತ್ರಗಳು",
+        selected: "ಆಯ್ಕೆಯಾಗಿದೆ",
+        select: "ಆಯ್ಕೆಮಾಡಿ",
+        clearSelection: "ಆಯ್ಕೆಯನ್ನು ತೆರವುಗೊಳಿಸಿ"
       },
       profile: {
         title: "ಪ್ರೊಫೈಲ್ ಮಾಹಿತಿ",
@@ -617,6 +793,62 @@ export const translations = {
       "12th-fail": "12ನೇ ತರಗತಿ ಅನುತ್ತೀರ್ಣ",
       "diploma": "ಡಿಪ್ಲೊಮಾ",
       "other": "ಇತರೆ"
+    },
+    // About section
+    about: {
+      title: "ನಮ್ಮ ಬಗ್ಗೆ",
+      subtitle: "ಗ್ರಾಮೀಣ ವೃತ್ತಿ ಮಾರ್ಗ (RCP): ಆಕಾಂಕ್ಷೆಗಳನ್ನು ಅವಕಾಶಗಳಾಗಿ ಪರಿವರ್ತಿಸುವುದು।",
+      introduction: "RCP ನಲ್ಲಿ, ಪ್ರತಿಭೆ ಸಾರ್ವತ್ರಿಕ ಎಂದು ನಾವು ನಂಬುತ್ತೇವೆ, ಆದರೆ ಅವಕಾಶಗಳು ಅಲ್ಲ. ಲಕ್ಷಾಂತರ ಗ್ರಾಮೀಣ ಯುವಕರು ವೃತ್ತಿ ಮಾರ್ಗದರ್ಶನದ ಕೊರತೆ, ಕೌಶಲ್ಯಗಳ ಸೀಮಿತ ಪ್ರವೇಶ ಮತ್ತು ಕಡಿಮೆ ಉದ್ಯೋಗ ಅವಕಾಶಗಳಂತಹ ಅಡೆತಡೆಗಳನ್ನು ಎದುರಿಸುತ್ತಾರೆ। ಮಹತ್ವಾಕಾಂಕ್ಷೆ ಮತ್ತು ಅವಕಾಶದ ನಡುವಿನ ಅಂತರವನ್ನು ಕಡಿಮೆ ಮಾಡುವ ಮೂಲಕ ಇದನ್ನು ಬದಲಾಯಿಸಲು ನಾವು ಅಸ್ತಿತ್ವದಲ್ಲಿದ್ದೇವೆ।",
+      visionTitle: "ನಮ್ಮ ದೃಷ್ಟಿ",
+      vision: "ಗ್ರಾಮೀಣ ಯುವಕರನ್ನು ವೃತ್ತಿ ಮಾರ್ಗದರ್ಶನ, ಕೌಶಲ್ಯಗಳು ಮತ್ತು ಅವಕಾಶಗಳ ಸಮಾನ ಪ್ರವೇಶದೊಂದಿಗೆ ಸಶಕ್ತಗೊಳಿಸುವುದು, ಆರ್ಥಿಕ ಸ್ವಾತಂತ್ರ್ಯ ಸಾಧಿಸಲು ಮತ್ತು ಗೌರವಾನ್ವಿತ, ಆಕಾಂಕ್ಷೆಯ ಭವಿಷ್ಯವನ್ನು ನಿರ್ಮಿಸಲು ಅವರನ್ನು ಸಕ್ರಿಯಗೊಳಿಸುವುದು।",
+      missionTitle: "ನಮ್ಮ ಧ್ಯೇಯ",
+      mission: "ವೈಯಕ್ತಿಕ ಕಲಿಕೆಯ ರೋಡ್‌ಮ್ಯಾಪ್‌ಗಳು, ಪ್ರವೇಶಿಸಬಹುದಾದ ತರಬೇತಿ, ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಬಲವಾದ ಉದ್ಯಮ ಸಂಪರ್ಕಗಳನ್ನು ಒದಗಿಸುವ ಮೂಲಕ ಮಹತ್ವಾಕಾಂಕ್ಷೆ ಮತ್ತು ಅವಕಾಶದ ನಡುವಿನ ಅಂತರವನ್ನು ಕಡಿಮೆ ಮಾಡುವುದು, ಪ್ರತಿ ಗ್ರಾಮೀಣ ಕಲಿಯುವವರು ಅರ್ಥಪೂರ್ಣ ಮತ್ತು ಸಮರ್ಥನೀಯ ವೃತ್ತಿಗಳಿಗೆ ಪರಿವರ್ತನೆಯಾಗಬಹುದೆಂದು ಖಚಿತಪಡಿಸುವುದು।",
+      challengesTitle: "ನಾವು ಪರಿಹರಿಸುವ ಸವಾಲುಗಳು",
+      currentChallenges: "ಪ್ರಸ್ತುತ ಸವಾಲುಗಳು",
+      ourSolutions: "ನಮ್ಮ ಪರಿಹಾರಗಳು",
+      challenges: [
+        "ಔಪಚಾರಿಕ ಶಿಕ್ಷಣದಿಂದ ಹೆಚ್ಚಿನ ಡ್ರಾಪ್‌ಔಟ್ ದರಗಳು",
+        "ಸಂಬಂಧಿತ ಕೌಶಲ್ಯಗಳ ಕೊರತೆಯಿಂದಾಗಿ ಕಡಿಮೆ ಉದ್ಯೋಗಾಕ್ಷಮತೆ",
+        "ಸೀಮಿತ ವೃತ್ತಿ ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಅರಿವು",
+        "ಗ್ರಾಮೀಣ ಪ್ರದೇಶಗಳಲ್ಲಿ ಡಿಜಿಟಲ್ ಪ್ರವೇಶದ ಅಂತರಗಳು"
+      ],
+      solutions: [
+        "ಮೊಬೈಲ್-ಸ್ನೇಹಿ, ಬಹುಭಾಷಾ ವಿಷಯ",
+        "ಸರ್ಕಾರಿ ಯೋಜನೆಗಳೊಂದಿಗೆ ಏಕೀಕರಣ (PMKVY)",
+        "ವೈಯಕ್ತಿಕ ವೃತ್ತಿ ರೋಡ್‌ಮ್ಯಾಪ್‌ಗಳು",
+        "ವಿಶ್ವಾಸಕ್ಕಾಗಿ ಸ್ಥಳೀಯ NGOಗಳೊಂದಿಗೆ ಪಾಲುದಾರಿಕೆ"
+      ],
+      whatWeOfferTitle: "ನಾವು ಏನು ಒದಗಿಸುತ್ತೇವೆ",
+      whatWeOfferDesc: "ನಾವು ಹೆಚ್ಚಿನ ಡ್ರಾಪ್‌ಔಟ್ ದರಗಳು, ಕಡಿಮೆ ಉದ್ಯೋಗಾಕ್ಷಮತೆ, ಸೀಮಿತ ವೃತ್ತಿ ಮಾರ್ಗದರ್ಶನ ಮತ್ತು ಗ್ರಾಮೀಣ ಪ್ರದೇಶಗಳಲ್ಲಿ ಡಿಜಿಟಲ್ ಪ್ರವೇಶದ ಅಂತರಗಳಂತಹ ನಿರ್ಣಾಯಕ ಸವಾಲುಗಳನ್ನು ಪರಿಹರಿಸುತ್ತೇವೆ।",
+      offerFeatures: [
+        "ಎಲ್ಲೆಲ್ಲಿಯೂ ಪ್ರವೇಶಿಸಬಹುದಾದ ಮೊಬೈಲ್-ಸ್ನೇಹಿ, ಬಹುಭಾಷಾ ವಿಷಯ",
+        "PMKVY ಯಂತಹ ಸರ್ಕಾರಿ ಯೋಜನೆಗಳೊಂದಿಗೆ ಏಕೀಕರಣ",
+        "ವೈಯಕ್ತಿಕ ವೃತ್ತಿ ರೋಡ್‌ಮ್ಯಾಪ್‌ಗಳು ಮತ್ತು ಕೌಶಲ್ಯ-ಆಧಾರಿತ ತರಬೇತಿ"
+      ],
+      keyFeaturesTitle: "ಮುಖ್ಯ ವೈಶಿಷ್ಟ್ಯಗಳು",
+      skillDevelopmentTitle: "ಕೌಶಲ್ಯ ಅಭಿವೃದ್ಧಿ",
+      skillFeatures: [
+        "ಡಿಜಿಟಲ್ ಸಾಕ್ಷರತೆ ತರಬೇತಿ",
+        "ಭಾಷೆ ಮತ್ತು ಸಂವಹನ ಕೌಶಲ್ಯಗಳು",
+        "ತಾಂತ್ರಿಕ ಮತ್ತು ವೃತ್ತಿಪರ ತರಬೇತಿ",
+        "ಸಾಫ್ಟ್ ಸ್ಕಿಲ್ಸ್ ಅಭಿವೃದ್ಧಿ"
+      ],
+      careerSupportTitle: "ವೃತ್ತಿ ಬೆಂಬಲ",
+      careerFeatures: [
+        "ವೈಯಕ್ತಿಕ ವೃತ್ತಿ ರೋಡ್‌ಮ್ಯಾಪ್‌ಗಳು",
+        "ಉದ್ಯೋಗ ಹೊಂದಾಣಿಕೆ ಮತ್ತು ನಿಯೋಜನೆ",
+        "ಸಂದರ್ಶನ ತಯಾರಿ",
+        "ಮಾರ್ಗದರ್ಶನ ಕಾರ್ಯಕ್ರಮಗಳು"
+      ],
+      partnersTitle: "ನಮ್ಮ ಪಾಲುದಾರರು",
+      partnersDesc: "ವ್ಯಾಪಕವಾದ ವೃತ್ತಿ ಅಭಿವೃದ್ಧಿ ಪರಿಹಾರಗಳನ್ನು ಒದಗಿಸಲು ನಾವು ಪ್ರಮುಖ ಸಂಸ್ಥೆಗಳು ಮತ್ತು ಸಂಸ್ಥೆಗಳೊಂದಿಗೆ ಸಹಕರಿಸುತ್ತೇವೆ।",
+      contactTitle: "ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ",
+      getInTouch: "ಸಂಪರ್ಕದಲ್ಲಿರಿ",
+      contactDesc: "ವಿಚಾರಣೆಗಳು, ಬೆಂಬಲ ಅಥವಾ ಪಾಲುದಾರಿಕೆ ಅವಕಾಶಗಳಿಗಾಗಿ, ನಮ್ಮನ್ನು ಸಂಪರ್ಕಿಸಿ:",
+      phone: "ಫೋನ್:",
+      email: "ಇಮೇಲ್:",
+      joinCommunityTitle: "ನಮ್ಮ ಸಮುದಾಯಕ್ಕೆ ಸೇರಿ",
+      joinCommunityDesc: "ನೀವು ನಿಮ್ಮ ವೃತ್ತಿಜೀವನವನ್ನು ನಿರ್ಮಿಸಲು ಮತ್ತು ಗ್ರಾಮೀಣ ಅಭಿವೃದ್ಧಿಗೆ ಕೊಡುಗೆ ನೀಡಲು ಬಯಸಿದರೆ, ನಮ್ಮ ಪ್ಲಾಟ್‌ಫಾರ್ಮ್‌ಗೆ ಸೇರಲು ಸ್ವಾಗತ. ಲಭ್ಯವಿರುವ ಅವಕಾಶಗಳು ಮತ್ತು ನಿಮ್ಮ ಆಸಕ್ತಿಗಳ ಆಧಾರದ ಮೇಲೆ ನೀವು ಕಲಿಯುವವರು, ಮಾರ್ಗದರ್ಶಕರು ಅಥವಾ ಸಮುದಾಯ ಪಾಲುದಾರರಾಗಿ ಭಾಗವಹಿಸಬಹುದು।"
     },
     // Navigation and common UI
     navigation: {
