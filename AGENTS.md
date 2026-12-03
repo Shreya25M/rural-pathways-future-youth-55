@@ -1,0 +1,1 @@
+- Use Lovable Cloud for backend services because it is the project's managed, integrated backend.
